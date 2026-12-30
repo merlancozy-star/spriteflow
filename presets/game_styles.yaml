@@ -1,0 +1,89 @@
+presets:
+  mmo_cel_portrait:
+    title: "MMO 二次元角色立绘标准预设"
+    checkpoint: "illustriousXL_v10.safetensors"
+    base_arch: "illustrious"
+    width: 832
+    height: 1216
+    steps: 24
+    cfg: 5.5
+    sampler_name: "euler_ancestral"
+    scheduler: "normal"
+    clip_skip: 2
+    hires_scale: 1.5
+    hires_steps: 16
+    hires_denoise: 0.28
+    upscale_target: 2048
+    upscale_model: "RealESRGAN_x4plus_anime_6B.pth"
+    tiled_vae: true
+    cutout_alpha: false
+    quality_tags:
+      - "masterpiece"
+      - "best quality"
+      - "anime cel shading"
+      - "clean lineart"
+      - "character standing portrait"
+    negative_tags:
+      - "worst quality"
+      - "low quality"
+      - "blurry"
+      - "bad anatomy"
+      - "extra fingers"
+      - "watermark"
+      - "text"
+    default_loras:
+      - name: "cel_lineart_xl.safetensors"
+        strength_model: 0.75
+        strength_clip: 0.70
+        base_model: "Illustrious"
+        trigger_words: ["cel_lineart"]
+
+  dark_arpg_icon:
+    title: "暗黑风装备与道具背包图标预设"
+    checkpoint: "sdxlBase_v10.safetensors"
+    base_arch: "sdxl"
+    width: 1024
+    height: 1024
+    steps: 22
+    cfg: 6.0
+    sampler_name: "dpmpp_2m"
+    scheduler: "karras"
+    clip_skip: 1
+    hires_scale: 1.0
+    hires_steps: 0
+    hires_denoise: 0.0
+    upscale_target: 0
+    upscale_model: "4x-UltraSharp.pth"
+    tiled_vae: false
+    cutout_alpha: true
+    quality_tags:
+      - "game item icon"
+      - "centered object"
+      - "solid neutral background"
+      - "hand-painted PBR texture"
+      - "crisp rim light"
+    negative_tags:
+      - "worst quality"
+      - "low quality"
+      - "cluttered background"
+      - "character"
+      - "hands"
+      - "text"
+      - "ui frame"
+    default_loras:
+      - name: "rpg_icon_sdxl.safetensors"
+        strength_model: 0.85
+        strength_clip: 0.85
+        base_model: "SDXL 1.0"
+        trigger_words: ["rpg_item_icon"]
+
+lora_registry:
+  cel_lineart_xl.safetensors:
+    base_model: "Illustrious"
+    trigger_words: ["cel_lineart"]
+  rpg_icon_sdxl.safetensors:
+    base_model: "SDXL 1.0"
+    trigger_words: ["rpg_item_icon"]
+  legacy_chibi_sd15.safetensors:
+    base_model: "SD 1.5"
+    trigger_words: ["chibi_style"]

@@ -1,0 +1,5 @@
+asset_id,category,name,preset,description,seed,loras,cutout_alpha
+npc_frost_mage,portrait,银霜司祭·艾琳,mmo_cel_portrait,银色齐肩发，紫瞳，深黑大衣配紫罗兰围巾，手持冰晶法杖，微光冷色调立绘,102401,cel_lineart_xl.safetensors:0.75,false
+npc_guild_smith,portrait,铁炉锻造师·巴隆,mmo_cel_portrait,红棕色短发胡须，皮革围裙，肩扛符文锻锤，暖光火星点缀角色立绘,102402,cel_lineart_xl.safetensors:0.70,false
+item_crimson_dagger,icon,猩红撕裂短匕,dark_arpg_icon,暗金锯齿短剑，剑槽泛暗红微光，哥特金属雕花护手，独立道具图标,204801,rpg_icon_sdxl.safetensors:0.85,true
+item_aether_flask,icon,以太秘境药剂,dark_arpg_icon,青蓝色发光水晶瓶，银质炼金封口，悬浮微粒，独立药水图标,204802,rpg_icon_sdxl.safetensors:0.80,true
